@@ -1,0 +1,3868 @@
+[
+  {
+    "advertId": "202610016589468",
+    "name": "Audi A3",
+    "year": 2017,
+    "slug": "2017-audi-a3",
+    "variant": "1.6 TDI Sport S Tronic Euro 6 (s/s) 4dr",
+    "description": "This 2017 Audi A3 TDI Sport is a well-equipped hatchback that combines practical engineering with a refined driving experience. Powered by a 1.6 litre diesel engine, this vehicle meets Euro 6 emission standards, ensuring it remains compliant with modern environmental regulations. The Sport trim level offers a balanced specification, providing a comfortable and functional interior environment for both driver and passengers.\n\nThe vehicle is designed with efficiency and convenience in mind, offering an impressive fuel economy of 74 mpg alongside low CO2 emissions, which helps to reduce running costs. It is also placed in a low insurance group, making it a sensible choice for a wide range of drivers. Practicality is enhanced by a suite of driver assistance technology, including adaptive cruise control with pre-sense front, and park assist with both front and rear sensors to simplify manoeuvring. Inside, the dual-zone electronic climate control allows for personalised temperature settings, while the exterior is fitted with xenon headlights and LED daytime running lights to improve visibility in various conditions.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "149,026 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2017 (67 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Diesel"
+          },
+          {
+            "label": "Body type",
+            "value": "Saloon"
+          },
+          {
+            "label": "Engine",
+            "value": "1.6L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "4"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 6"
+          },
+          {
+            "label": "Body colour",
+            "value": "Blue"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "10.7 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "126mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "108BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "249NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "74.3mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,416mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,458mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,960mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,637mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "50L"
+          },
+          {
+            "label": "Boot space (seats down)",
+            "value": "880L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "425L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,290kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "105g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "19E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£200"
+          },
+          {
+            "label": "Urban",
+            "value": "65.7mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "80.7mpg"
+          },
+          {
+            "label": "Average",
+            "value": "74.3mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "3"
+          },
+          {
+            "label": "Service history",
+            "value": "Full"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "2 x USB Charging Ports and 1 x AUX-IN"
+          },
+          {
+            "name": "8 Passive Speakers"
+          },
+          {
+            "name": "Audi Connect Infotainment Services - 3 Month Trial"
+          },
+          {
+            "name": "Audi Smartphone Interface"
+          },
+          {
+            "name": "Bluetooth Interface"
+          },
+          {
+            "name": "CD Drive"
+          },
+          {
+            "name": "DAB Digital Radio"
+          },
+          {
+            "name": "MMI Navigation - SD Card Based"
+          },
+          {
+            "name": "MMI Radio Plus with 7in Electrically Retractable Colour MMI Screen"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Adaptive Cruise Control including Pre-Sense Front"
+          },
+          {
+            "name": "Audi Drive Select"
+          },
+          {
+            "name": "Colour Drivers Information System - DIS"
+          },
+          {
+            "name": "Cruise Control"
+          },
+          {
+            "name": "Park Assist"
+          },
+          {
+            "name": "Rear Parking Sensors"
+          },
+          {
+            "name": "Tyre Pressure Monitoring System"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "17in Alloy Wheels - 5-Arm Design"
+          },
+          {
+            "name": "Anti Theft Locking Wheel Bolts"
+          },
+          {
+            "name": "Blue exterior colour"
+          },
+          {
+            "name": "Body Coloured Door Mirrors"
+          },
+          {
+            "name": "Chrome-Plated Exhaust Tailpipe Trim"
+          },
+          {
+            "name": "Door Mirrors - Electrically Adjustable and Heated with Integrated LED Side Indicators"
+          },
+          {
+            "name": "Electric Windows - Front and Rear"
+          },
+          {
+            "name": "Space Saver Spare Wheel"
+          },
+          {
+            "name": "Sport Side Air Inlet Grille and Diffuser Insert"
+          },
+          {
+            "name": "Window Surrounds - Aluminium"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Light and Rain Sensors"
+          },
+          {
+            "name": "Xenon Headlights with LED Daytime Running Lights"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "Aluminium Interior Elements"
+          },
+          {
+            "name": "Door Sill Trims with Aluminium Inlay"
+          },
+          {
+            "name": "Dual-Zone Electronic Climate Control"
+          },
+          {
+            "name": "Front Centre Armrest"
+          },
+          {
+            "name": "Front and Rear Floor Mats"
+          },
+          {
+            "name": "Inlays - Aluminium Mistral Silver"
+          },
+          {
+            "name": "Interior Lighting"
+          },
+          {
+            "name": "Luggage Compartment - Lashing Points x4"
+          },
+          {
+            "name": "Manual Front Seat Adjustment"
+          },
+          {
+            "name": "Non-Smoking Package"
+          },
+          {
+            "name": "Seats - Split Folding Rear - 60-40"
+          },
+          {
+            "name": "Steering Wheel - 3-Spoke Leather - Multi-function - Sports - Shift Paddles"
+          },
+          {
+            "name": "Storage Compartments in the Door Side Trims-Centre Console-Under Drivers Seat"
+          },
+          {
+            "name": "Tool Kit and Jack"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Dynamic Suspension"
+          },
+          {
+            "name": "Electromechanical Power Steering"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "6-Airbag System with Knee Airbag for Driver"
+          },
+          {
+            "name": "Anti-Theft Alarm"
+          },
+          {
+            "name": "Child Locks - Manual"
+          },
+          {
+            "name": "ESC - Electronic Stabilisation Control inc ABS - ASR and EDL"
+          },
+          {
+            "name": "Electromechanical Parking Brake"
+          },
+          {
+            "name": "First Aid Kit"
+          },
+          {
+            "name": "ISOFIX Child Seat Mounting and Top Tether"
+          },
+          {
+            "name": "Immobiliser"
+          },
+          {
+            "name": "Remote Central Locking with 2 Fold Away Keys"
+          },
+          {
+            "name": "Seat Belt Monitoring"
+          },
+          {
+            "name": "Seat Belt Reminder for All Seats"
+          },
+          {
+            "name": "Warning Triangle"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202611278291086",
+    "name": "Vauxhall Mokka X",
+    "year": 2017,
+    "slug": "2017-vauxhall-mokka-x",
+    "variant": "1.4i Turbo Elite Auto Euro 6 5dr",
+    "description": "This 2017 Vauxhall Mokka X i Turbo Elite is a practical choice for those seeking a reliable compact SUV. Powered by a 1.4 litre petrol engine that meets Euro 6 emission standards, this vehicle has been maintained by only two owners from new. The Elite trim level offers a comprehensive specification, ensuring that the driving experience is both comfortable and well equipped for daily use.\n\nThe vehicle includes several features designed to enhance convenience and comfort, such as the Winter Pack which provides heated seats and a heated steering wheel for colder days. Parking is made simpler with front and rear distance sensors, while the automatic lighting control adjusts the headlights as needed. Inside, the R4.0 IntelliLink touch screen infotainment system supports Apple CarPlay, Android Auto, and Bluetooth connectivity, allowing for seamless integration with mobile devices. Furthermore, the electronic climate control system maintains a consistent cabin temperature, and the vehicle benefits from a low insurance group, making it a sensible option for a wide range of drivers.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "80,876 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2017 (17 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Petrol"
+          },
+          {
+            "label": "Body type",
+            "value": "SUV"
+          },
+          {
+            "label": "Engine",
+            "value": "1.4L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "5"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 6"
+          },
+          {
+            "label": "Body colour",
+            "value": "Orange"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-60mph",
+            "value": "10.1 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "119mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "138BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "199NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "43.5mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,658mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,275mm"
+          },
+          {
+            "label": "Width",
+            "value": "2,038mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,555mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "53L"
+          },
+          {
+            "label": "Boot space (seats down)",
+            "value": "1,305L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "356L"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "149g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "14E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£225"
+          },
+          {
+            "label": "Urban",
+            "value": "32.1mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "47.1mpg"
+          },
+          {
+            "label": "Average",
+            "value": "43.5mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "12-Volt Electrical Accessory Socket"
+          },
+          {
+            "name": "12V Power Socket - Rear"
+          },
+          {
+            "name": "12v Auxiliary Power Socket Behind Front Seats"
+          },
+          {
+            "name": "R4.0 IntelliLink Touch-Screen Infotainment System"
+          },
+          {
+            "name": "Speakers - x6"
+          },
+          {
+            "name": "Vauxhall OnStar"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Central Facia Display"
+          },
+          {
+            "name": "Cruise Control with Speed Limiter"
+          },
+          {
+            "name": "Driver Information Display"
+          },
+          {
+            "name": "Front and Rear Parking Distance Sensors"
+          },
+          {
+            "name": "Fuel Gauge with Low Fuel Warning Light"
+          },
+          {
+            "name": "Multi-Function Trip Computer"
+          },
+          {
+            "name": "Rev Counter"
+          },
+          {
+            "name": "Speedometer"
+          },
+          {
+            "name": "TPMS - Tyre Pressure Monitoring System"
+          },
+          {
+            "name": "Water Temperature Gauge with Warning Light"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "18in Alloy Wheels - Multi-Spoke"
+          },
+          {
+            "name": "Alloy Effect Door Sill Covers"
+          },
+          {
+            "name": "Black B-Pillars"
+          },
+          {
+            "name": "Body Colour Door Mirrors"
+          },
+          {
+            "name": "Body Side Protection Mouldings"
+          },
+          {
+            "name": "Body-Colour Door Handles"
+          },
+          {
+            "name": "Chrome Effect Front Grille Bar"
+          },
+          {
+            "name": "Chrome Effect Side Window Trim"
+          },
+          {
+            "name": "Dark Tinted Windows"
+          },
+          {
+            "name": "Electrically Operated Front Windows with Safety Autoreverse and One-Touch Facility"
+          },
+          {
+            "name": "Electrically Operated Rear Windows"
+          },
+          {
+            "name": "Exhaust Tailpipes - Stainless Steel"
+          },
+          {
+            "name": "Heated Rear Screen with Automatic Timed Cut-off"
+          },
+          {
+            "name": "Intermittent Rear Window Wash-Wipe"
+          },
+          {
+            "name": "Laminated Windscreen"
+          },
+          {
+            "name": "Locking Wheel Nuts"
+          },
+          {
+            "name": "Orange exterior colour"
+          },
+          {
+            "name": "Rear Fog Light"
+          },
+          {
+            "name": "Reversing Lights"
+          },
+          {
+            "name": "Roof Rails - Silver Effect"
+          },
+          {
+            "name": "Skid Plates - Protective Front Alloy Effect"
+          },
+          {
+            "name": "Solar Heat Absorbing Windscreen"
+          },
+          {
+            "name": "Twin Electrically Adjustable - Heated - Foldable Door Mirrors - Wide-Angle on Drivers Side with Automatic Timed Cut-Off"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Automatic Lighting Control"
+          },
+          {
+            "name": "Daytime Running Lights - LED"
+          },
+          {
+            "name": "Door-to-Door Illumination"
+          },
+          {
+            "name": "Fog Lights - Front"
+          },
+          {
+            "name": "Halogen Headlights"
+          },
+          {
+            "name": "Headlights - High Beam Assist"
+          },
+          {
+            "name": "High-Level LED Centre Rear Brake Light"
+          },
+          {
+            "name": "Lights On Audible Warning"
+          },
+          {
+            "name": "Manual Headlight Beam Levelling"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "60-40 Split Flip and Fold Rear Seat"
+          },
+          {
+            "name": "Armrest - Front Centre"
+          },
+          {
+            "name": "Automatically Dimming Anti-Dazzle Rear-View Mirror"
+          },
+          {
+            "name": "Black Facia"
+          },
+          {
+            "name": "Centre Rear Seat Head Restraint"
+          },
+          {
+            "name": "Chrome Effect Interior Door Handles"
+          },
+          {
+            "name": "Drivers and Front Passengers Illuminated Vanity Mirrors with Flip-Up Cover"
+          },
+          {
+            "name": "Electronic Climate Control including Air Conditioning"
+          },
+          {
+            "name": "Foldable Luggage Area Cover"
+          },
+          {
+            "name": "Four Adjustable Facia Vents"
+          },
+          {
+            "name": "Front Door Pockets"
+          },
+          {
+            "name": "Front and Rear Passengers Assist Handles"
+          },
+          {
+            "name": "Fully Carpeted Luggage Area"
+          },
+          {
+            "name": "Head Restraints - Height Adjustable Outer Rear Seats"
+          },
+          {
+            "name": "Height-Adjustable Front Seat Head Restraints"
+          },
+          {
+            "name": "Illuminated Glovebox with Lid"
+          },
+          {
+            "name": "Illuminated Luggage Area"
+          },
+          {
+            "name": "Interior Courtesy Light Operated By Door Switches"
+          },
+          {
+            "name": "Rain Sensitive Windscreen Wipers"
+          },
+          {
+            "name": "Rake and Reach Adjustable Steering"
+          },
+          {
+            "name": "Rear Seat Centre Armrest with Drinks Holders"
+          },
+          {
+            "name": "Seats - Ergonomic Sports Front"
+          },
+          {
+            "name": "Side Window Demist Vents"
+          },
+          {
+            "name": "Steering Wheel - Mounted Audio Controls"
+          },
+          {
+            "name": "Steering Wheel - Three-Spoke Design - Leather Covered - Satin Chrome-Effect Bezel"
+          },
+          {
+            "name": "Storage Pocket on Drivers Seat Back"
+          },
+          {
+            "name": "Storage Pockets on Front Seat Backs"
+          },
+          {
+            "name": "Two Drinks Holders in Front Centre Console"
+          },
+          {
+            "name": "Two Speed Windscreen Wipers with Variable Intermittent Wipe"
+          },
+          {
+            "name": "Windscreen Demist Vents"
+          },
+          {
+            "name": "Winter Pack"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Speed Sensitive Power Assisted Steering"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "ABS - Anti-Lock Braking System"
+          },
+          {
+            "name": "Adaptive Brake Lights"
+          },
+          {
+            "name": "Airbag - Drivers"
+          },
+          {
+            "name": "Airbags - Front Seat Side-Impact"
+          },
+          {
+            "name": "Burst-Proof Door Locks and Anti-Jam Door Design"
+          },
+          {
+            "name": "Child Proof Locks on Rear Doors"
+          },
+          {
+            "name": "Collapsible Windscreen Wiper System"
+          },
+          {
+            "name": "Deactivation Switch For Front Passengers Front and Side Impact Airbags"
+          },
+          {
+            "name": "Deformation Zones Front and Rear"
+          },
+          {
+            "name": "Drivers and Front Passengers Lap Belt Pretensioner System"
+          },
+          {
+            "name": "EBD - Electronic Brakeforce Distribution"
+          },
+          {
+            "name": "ESP - Switchable Electronic Stability Programme"
+          },
+          {
+            "name": "Electronically Protected Audio Equipment"
+          },
+          {
+            "name": "Emergency Brake Assist"
+          },
+          {
+            "name": "Energy Absorbing Steering Column"
+          },
+          {
+            "name": "Engine Deadlock Immobiliser"
+          },
+          {
+            "name": "Front Body Lock Diagonal Seatbelt Pretensioner System"
+          },
+          {
+            "name": "Front Passenger Airbag"
+          },
+          {
+            "name": "Front Seatbelt Force Limiters"
+          },
+          {
+            "name": "Front and Rear Seatbelt Unfastened Warning Light"
+          },
+          {
+            "name": "Full Size Curtain Airbags for Driver - Front Passenger and Outer Rear Seat Passengers"
+          },
+          {
+            "name": "HSA - Hill Start Assist"
+          },
+          {
+            "name": "Hazard Warning Lights"
+          },
+          {
+            "name": "Height Adjustable Inertia-Reel Lap and Diagonal Seatbelts"
+          },
+          {
+            "name": "ISOFIX Child Seat Restraint System for Outer Rear Seats Incorporating Top Tether"
+          },
+          {
+            "name": "Pedal Release System"
+          },
+          {
+            "name": "Reinforced Passenger Safety Cell"
+          },
+          {
+            "name": "Remote Control Central Locking"
+          },
+          {
+            "name": "Remote Control Security Alarm System"
+          },
+          {
+            "name": "Side Impact Protection Beams"
+          },
+          {
+            "name": "Three Inertia-Reel Lap and Diagonal Rear Seatbelts"
+          },
+          {
+            "name": "Upper and Lower Bumper Design"
+          },
+          {
+            "name": "VIN - Visible Vehicle Identification Number"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202611127865471",
+    "name": "Nissan Juke",
+    "year": 2016,
+    "slug": "2016-nissan-juke",
+    "variant": "1.6 Tekna XTRON Euro 6 5dr",
+    "description": "This 2016 Nissan Juke Tekna is a practical and well-equipped compact crossover powered by a 1.6 litre petrol engine. As a Euro 6 compliant vehicle, it meets modern emission standards, making it a sensible choice for various driving environments. The Tekna trim level offers a comprehensive specification, ensuring that the driving experience is both comfortable and straightforward for daily use.\n\nThe vehicle stands out due to its combination of efficiency and convenience features, offering a fuel economy of 47 mpg and falling into a low insurance group, which helps keep running costs manageable. Drivers benefit from a range of technology designed to simplify journeys, including a colour reversing camera with parking assistance and Bluetooth telephone integration. Comfort is prioritised with heated front seats and automatic climate control, while the intelligent key system with a push button start provides added ease for entry and ignition. These features collectively offer a high level of functionality that enhances the overall ownership experience.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "59,611 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2016 (66 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Petrol"
+          },
+          {
+            "label": "Body type",
+            "value": "SUV"
+          },
+          {
+            "label": "Engine",
+            "value": "1.6L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "5"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 6"
+          },
+          {
+            "label": "Body colour",
+            "value": "Black"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "11.5 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "106mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "115BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "159NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "47.1mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,565mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,135mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,765mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,530mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "46L"
+          },
+          {
+            "label": "Boot space (seats down)",
+            "value": "1,189L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "354L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,205kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "139g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "10E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£200"
+          },
+          {
+            "label": "Urban",
+            "value": "37.7mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "55.4mpg"
+          },
+          {
+            "label": "Average",
+            "value": "47.1mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "12V Socket - Front"
+          },
+          {
+            "name": "AUX Socket for MP3 Player"
+          },
+          {
+            "name": "DAB and Internet Radio with 6 Speakers"
+          },
+          {
+            "name": "NissanConnect"
+          },
+          {
+            "name": "Telephone - Bluetooth Integration"
+          },
+          {
+            "name": "USB Port"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Colour Reversing Camera"
+          },
+          {
+            "name": "Cruise Control with Speed Limiter"
+          },
+          {
+            "name": "Drive Computer with Temperature Gauge"
+          },
+          {
+            "name": "Gear Shift Indicator"
+          },
+          {
+            "name": "Nissan Dynamic Control System"
+          },
+          {
+            "name": "TPMS - Tyre Pressure Monitoring System"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "17in Alloy Wheels - Urban"
+          },
+          {
+            "name": "Black exterior colour"
+          },
+          {
+            "name": "Body Coloured Handles"
+          },
+          {
+            "name": "Body-Coloured Door Mirrors with LED Indicators"
+          },
+          {
+            "name": "Electric Folding and Heated Door Mirrors"
+          },
+          {
+            "name": "Front and Rear Electric Windows"
+          },
+          {
+            "name": "Puncture Repair Kit"
+          },
+          {
+            "name": "Rear Privacy Glass"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Automatic Lights and Wipers"
+          },
+          {
+            "name": "Front Fog Lights"
+          },
+          {
+            "name": "LED Signature Daytime Running Lights"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "2 Speed Wiper with Variable Intermittent"
+          },
+          {
+            "name": "3 Adjustable Rear Head Restraints"
+          },
+          {
+            "name": "60-40 Split Rear Folding Seats"
+          },
+          {
+            "name": "Armrest - Coloured Stitching to Matching Centre Console"
+          },
+          {
+            "name": "Automatic Climate Control with Pollen Filter"
+          },
+          {
+            "name": "Black Headliner"
+          },
+          {
+            "name": "Boot Capacity with Flexi-Floor Board"
+          },
+          {
+            "name": "Chrome Interior Door Handles"
+          },
+          {
+            "name": "Front Armrest"
+          },
+          {
+            "name": "Front Cupholders x2"
+          },
+          {
+            "name": "Front Door Pockets with Drinks Bottle Holders"
+          },
+          {
+            "name": "Front Map Reading Lights"
+          },
+          {
+            "name": "Glovebox"
+          },
+          {
+            "name": "Height Adjustable Driver Seat"
+          },
+          {
+            "name": "Leather Steering Wheel and Gear Knob"
+          },
+          {
+            "name": "Premium Leather - Black with Black Centre Console"
+          },
+          {
+            "name": "Rear Tonneau Cover Integrated into Tailgate"
+          },
+          {
+            "name": "Seats - Heated Front"
+          },
+          {
+            "name": "Steering Wheel Mounted Audio Controls"
+          },
+          {
+            "name": "Tilt Adjustable Steering Wheel"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Power Assisted Steering - Speed Sensitive"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "Airbag - Driver"
+          },
+          {
+            "name": "Airbag - Front Passenger"
+          },
+          {
+            "name": "Airbags - Curtain"
+          },
+          {
+            "name": "Airbags - Side"
+          },
+          {
+            "name": "ESP ABS EBD and Brake Assist"
+          },
+          {
+            "name": "Engine Immobiliser"
+          },
+          {
+            "name": "Front Seat Belt Height Adjustment"
+          },
+          {
+            "name": "Front Seat Belts with Load Limiter and Pretensioners"
+          },
+          {
+            "name": "ISOFIX Child Seat Anchoring Points"
+          },
+          {
+            "name": "Intelligent Key with Start Push Button"
+          },
+          {
+            "name": "Passenger Airbag Cut-Off Switch"
+          },
+          {
+            "name": "Rear Door Child Locks"
+          },
+          {
+            "name": "Rear Wiper with Intermittent"
+          },
+          {
+            "name": "Safety Pack"
+          },
+          {
+            "name": "Traction Control"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202610016589342",
+    "name": "SEAT Ibiza",
+    "year": 2013,
+    "slug": "2013-seat-ibiza",
+    "variant": "1.4 TSI Cupra Sport Coupe DSG Euro 5 3dr",
+    "description": "This 2013 SEAT Ibiza TSI Cupra is a well-maintained example of this popular hatchback, having covered 64,081 miles. As a Cupra variant, it is powered by a 1.4-litre petrol engine, offering a balance of performance and practicality. This vehicle represents a solid choice for those seeking a compact car with a focus on driving engagement and a well-established reputation for reliability.\n\nThe performance credentials of this model are clear, with the ability to accelerate from 0 to 62mph in 6.9 seconds, making it a capable performer on the road. To support this power, the car is equipped with racing brakes for enhanced stopping control and bi-xenon headlights to improve visibility in various conditions. Inside, the cabin is designed for comfort and convenience, featuring climate control and a refrigerated glovebox to keep items cool. Connectivity is also straightforward, thanks to the integrated Bluetooth phone connection, ensuring that essential technology is easily accessible while driving.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "64,081 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2013 (13 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Petrol"
+          },
+          {
+            "label": "Body type",
+            "value": "Hatchback"
+          },
+          {
+            "label": "Engine",
+            "value": "1.4L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "3"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 5"
+          },
+          {
+            "label": "Body colour",
+            "value": "White"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "6.9 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "140mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "178BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "249NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "47.9mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,428mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,034mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,693mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,469mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "45L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "284L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,259kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "139g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "28E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£200"
+          },
+          {
+            "label": "Urban",
+            "value": "37.7mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "55.4mpg"
+          },
+          {
+            "label": "Average",
+            "value": "47.9mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "5"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "12 Volt Power Supply in Centre Console"
+          },
+          {
+            "name": "3D Satellite Navigation"
+          },
+          {
+            "name": "Anti-Theft Roof Antenna"
+          },
+          {
+            "name": "Bluetooth Audio Streaming"
+          },
+          {
+            "name": "Bluetooth Phone Connection"
+          },
+          {
+            "name": "FM-AM Radio"
+          },
+          {
+            "name": "Four Speakers"
+          },
+          {
+            "name": "MP3 Compatible CD Player"
+          },
+          {
+            "name": "SD Card Slot for MP3 Playback"
+          },
+          {
+            "name": "SEAT Portable System"
+          },
+          {
+            "name": "Touch Screen - 5in"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Cruise Control"
+          },
+          {
+            "name": "Gearshift Indicator"
+          },
+          {
+            "name": "Trip Computer"
+          },
+          {
+            "name": "Tyre Pressure Monitoring System"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "17in Alloy Wheels - Barcino"
+          },
+          {
+            "name": "Bumpers - Exclusive Cupra Front and Rear"
+          },
+          {
+            "name": "Dark Tinted Windows"
+          },
+          {
+            "name": "Door Mirrors - Gloss Black"
+          },
+          {
+            "name": "Electric Windows - Front with One-Touch and Anti-Squeeze"
+          },
+          {
+            "name": "Electrically Adjustable Door Mirrors"
+          },
+          {
+            "name": "Electrically Folding and Heated Door Mirrors"
+          },
+          {
+            "name": "Emergency Tyre Repair Kit"
+          },
+          {
+            "name": "Exclusive Cupra Styling Details"
+          },
+          {
+            "name": "Locking Wheel Bolts"
+          },
+          {
+            "name": "SEAT Logo Tailgate Release"
+          },
+          {
+            "name": "White exterior colour"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Bi-Xenon Headlights"
+          },
+          {
+            "name": "Front Fog Lights with Cornering Function"
+          },
+          {
+            "name": "Headlight Washer System"
+          },
+          {
+            "name": "Headlights - Adaptive Front Lighting System"
+          },
+          {
+            "name": "Headlights - Auto-On - Light Sensor"
+          },
+          {
+            "name": "Headlights - Coming Home Function"
+          },
+          {
+            "name": "LED Daytime Running Lights"
+          },
+          {
+            "name": "LED Rear Light Clusters"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "Auto-Dimming Rear View Mirror"
+          },
+          {
+            "name": "Black Roof Lining"
+          },
+          {
+            "name": "Climate Control"
+          },
+          {
+            "name": "Climate Control with Refrigerated Glovebox"
+          },
+          {
+            "name": "Cupholders - x3"
+          },
+          {
+            "name": "Cupra Bi-colour Part-Leather Seat Pack - Black/White"
+          },
+          {
+            "name": "Dust and Pollen Filter"
+          },
+          {
+            "name": "Height Adjustable Passenger Seat with Easy Entry"
+          },
+          {
+            "name": "Height and Reach Adjustable Steering Wheel"
+          },
+          {
+            "name": "Height-Adjustable Drivers Seat"
+          },
+          {
+            "name": "Illuminated Glovebox"
+          },
+          {
+            "name": "Leather Gear Knob"
+          },
+          {
+            "name": "Leather Steering Wheel"
+          },
+          {
+            "name": "Rain Sensing Wipers"
+          },
+          {
+            "name": "Seats - Sports Exclusive Cupra"
+          },
+          {
+            "name": "Split Folding Rear Seats - 60-40"
+          },
+          {
+            "name": "Steering Wheel - Audio Controls"
+          },
+          {
+            "name": "Steering Wheel-Mounted Gearshift Paddles"
+          },
+          {
+            "name": "Technology Pack"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Electro-Mechanical Power Steering - Speed-Sensitive"
+          },
+          {
+            "name": "Electronic Differential Lock System - XDS"
+          },
+          {
+            "name": "Racing Brakes"
+          },
+          {
+            "name": "Sports Suspension"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "Airbags - Driver"
+          },
+          {
+            "name": "Airbags - Front Passenger"
+          },
+          {
+            "name": "Airbags - Head and Thorax"
+          },
+          {
+            "name": "Alarm - Volumetric"
+          },
+          {
+            "name": "Anti-Lock Braking System - ABS"
+          },
+          {
+            "name": "Deadlocks"
+          },
+          {
+            "name": "EBA - Electronic Brake Assist"
+          },
+          {
+            "name": "Electronic Stability Control - ESC"
+          },
+          {
+            "name": "Front Passenger Airbag De-Activation"
+          },
+          {
+            "name": "Hill Hold Control"
+          },
+          {
+            "name": "ISOFIX Points in Rear Seats"
+          },
+          {
+            "name": "Rear Wiper"
+          },
+          {
+            "name": "Remote Central Locking"
+          },
+          {
+            "name": "Remote Key - Folding x2"
+          },
+          {
+            "name": "TCS - Traction Control System"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202611198062331",
+    "name": "Nissan Qashqai",
+    "year": 2013,
+    "slug": "2013-nissan-qashqai",
+    "variant": "1.6 Tekna CVT 2WD Euro 5 5dr (AVM)",
+    "description": "This 2013 Nissan Qashqai Tekna is a well-maintained example of a popular family vehicle, powered by a reliable 1.6 litre petrol engine. With a very low mileage of 40,567 miles for its age and having had only two owners from new, this car offers a clear history for its next driver. The Tekna trim level provides a high specification, ensuring that this vehicle remains a practical and comfortable choice for daily driving.\n\nThe interior of this Qashqai is designed to enhance the driving experience through thoughtful details, such as the premium Bose audio system which includes seven speakers for high-quality sound. Comfort and safety are prioritised with active front head restraints that feature height adjustment, while the cabin atmosphere is improved by ambient footwell lighting. Practical touches like the leather gear knob and the speed-sensitive autolock function add convenience to every journey. Furthermore, this model sits in a low insurance group, making it a sensible and cost-effective option compared to many other vehicles in its class.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "40,567 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2013 (63 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Petrol"
+          },
+          {
+            "label": "Body type",
+            "value": "SUV"
+          },
+          {
+            "label": "Engine",
+            "value": "1.6L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "5"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 5"
+          },
+          {
+            "label": "Body colour",
+            "value": "Grey"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "13 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "108mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "115BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "159NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "44.1mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,615mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,330mm"
+          },
+          {
+            "label": "Width",
+            "value": "2,120mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,630mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "65L"
+          },
+          {
+            "label": "Boot space (seats down)",
+            "value": "860L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "410L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,344kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "149g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "18E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£225"
+          },
+          {
+            "label": "Urban",
+            "value": "34.9mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "52.3mpg"
+          },
+          {
+            "label": "Average",
+            "value": "44.1mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "12V Socket - Front"
+          },
+          {
+            "name": "AUX-In Socket"
+          },
+          {
+            "name": "Bose Audio System - Speakers x7"
+          },
+          {
+            "name": "CD Radio"
+          },
+          {
+            "name": "Nissan Connect 5in Touch-Screen Navigation System"
+          },
+          {
+            "name": "USB - iPod Connectivity"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Around View Monitor - 360 Bird-View"
+          },
+          {
+            "name": "Colour Front-Rear and Passenger Side Cameras"
+          },
+          {
+            "name": "Cruise Control with Speed Limiter"
+          },
+          {
+            "name": "Drive Computer"
+          },
+          {
+            "name": "Reversing Camera"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "18in Alloy Wheels - Pewter"
+          },
+          {
+            "name": "Chrome-Trimmed LCD Combimeter"
+          },
+          {
+            "name": "Door Mirrors - Electric Adjustment and Heated"
+          },
+          {
+            "name": "Electric Folding Door Mirrors"
+          },
+          {
+            "name": "Electric Windows - Front and Rear"
+          },
+          {
+            "name": "Grey exterior colour"
+          },
+          {
+            "name": "Panoramic Glass Roof"
+          },
+          {
+            "name": "Rear Privacy Glass"
+          },
+          {
+            "name": "Roof Rails"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Automatic Lighting System"
+          },
+          {
+            "name": "Front Fog Lights"
+          },
+          {
+            "name": "Headlights - Washers"
+          },
+          {
+            "name": "Xenon Clear Lens Headlights"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "Ambient Footwell Lighting"
+          },
+          {
+            "name": "Armrest - Rear"
+          },
+          {
+            "name": "Auto Rain Sensing Wipers"
+          },
+          {
+            "name": "Driver Seat Height Adjustment"
+          },
+          {
+            "name": "Dual Zone Climate Control"
+          },
+          {
+            "name": "Front Armrest"
+          },
+          {
+            "name": "Front Cupholders x2"
+          },
+          {
+            "name": "Front Map Reading Lights"
+          },
+          {
+            "name": "Head Restraints - 3 Rear"
+          },
+          {
+            "name": "Leather Gear Knob"
+          },
+          {
+            "name": "Leather Steering Wheel"
+          },
+          {
+            "name": "Pollen Filter"
+          },
+          {
+            "name": "Rear Cupholder"
+          },
+          {
+            "name": "Rear Reading Lights"
+          },
+          {
+            "name": "Seats - 60-40 Split Foldable Rear Bench"
+          },
+          {
+            "name": "Seats - Drivers Lumbar Support"
+          },
+          {
+            "name": "Seats - Heated Front"
+          },
+          {
+            "name": "Steering Wheel Mounted Audio Controls"
+          },
+          {
+            "name": "Tilt and Telescopic Adjustable Steering Wheel"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Electric Speed-Sensitive Power Steering"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "ABS - Anti Lock Brakes"
+          },
+          {
+            "name": "Active Front Head Restraints with Height Adjustment"
+          },
+          {
+            "name": "Active Front Headrests with Height Adjustment"
+          },
+          {
+            "name": "Airbag - Driver"
+          },
+          {
+            "name": "Airbag - Front Passenger"
+          },
+          {
+            "name": "Airbags - Curtain"
+          },
+          {
+            "name": "Airbags - Side"
+          },
+          {
+            "name": "Alarm - Ultrasonic"
+          },
+          {
+            "name": "Brake Assist"
+          },
+          {
+            "name": "EBD - Electronic Brakeforce Distribution"
+          },
+          {
+            "name": "ESP - Electronic Stability Programme"
+          },
+          {
+            "name": "Engine Immobiliser"
+          },
+          {
+            "name": "ISOFIX Child Seat Anchoring Points"
+          },
+          {
+            "name": "Intelligent Key"
+          },
+          {
+            "name": "Rear Door Child Locks"
+          },
+          {
+            "name": "Speed-sensitive autolock function"
+          },
+          {
+            "name": "Traction Control"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202610177084188",
+    "name": "Mazda6",
+    "year": 2016,
+    "slug": "2016-mazda6",
+    "variant": "2.2 SKYACTIV-D Sport Nav Auto Euro 6 (s/s) 4dr",
+    "description": "This 2016 Mazda6, presented in the Sport Nav trim, features a 2.2 litre diesel engine that meets Euro 6 emission standards. With a recorded mileage of 63,269 miles, this vehicle offers a well-maintained option for those seeking a reliable saloon. The SKYACTIV-D engine is designed to balance performance with efficiency, making it a practical choice for various driving needs.\n\nThe vehicle is equipped with several features designed to enhance daily convenience, including smart keyless entry and dusk-sensing automatic headlights. Parking is made simpler with the integrated reversing camera, while comfort is prioritised through a heated steering wheel and a driver seat that includes power slide, recline, and height adjustment with a memory function. Beyond these amenities, the car stands out for its fuel economy of 59 mpg and a large boot space, providing significant practicality for longer journeys. Furthermore, its low insurance group rating makes it a cost-effective option compared to many other vehicles in its class.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "63,269 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2016 (66 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Diesel"
+          },
+          {
+            "label": "Body type",
+            "value": "Saloon"
+          },
+          {
+            "label": "Engine",
+            "value": "2.2L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "4"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 6"
+          },
+          {
+            "label": "Body colour",
+            "value": "Black"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "8.4 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "134mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "173BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "420NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "58.9mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,450mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,870mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,840mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,830mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "62L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "489L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,525kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "127g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "23E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£170"
+          },
+          {
+            "label": "Urban",
+            "value": "47.1mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "67.3mpg"
+          },
+          {
+            "label": "Average",
+            "value": "58.9mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "4"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "Integrated Bluetooth System"
+          },
+          {
+            "name": "Multimedia System"
+          },
+          {
+            "name": "Satellite Navigation System"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Cruise Control with Manual Speed Adjustment"
+          },
+          {
+            "name": "Front and Rear Parking Distance Sensors"
+          },
+          {
+            "name": "Mazda Radar Cruise Control"
+          },
+          {
+            "name": "Meter Set Display - Active Driving Display"
+          },
+          {
+            "name": "Multimedia Commander"
+          },
+          {
+            "name": "Reversing Camera"
+          },
+          {
+            "name": "Traffic Sign Recognition"
+          },
+          {
+            "name": "Trip Computer"
+          },
+          {
+            "name": "Tyre Pressure Monitoring System"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "19in Alloy Wheels - Bright Finish"
+          },
+          {
+            "name": "Black exterior colour"
+          },
+          {
+            "name": "Door Handles - Body Coloured"
+          },
+          {
+            "name": "Door Mirrors - Electrically Adjustable - Heated - Power Folding with Integrated Indicator Lights"
+          },
+          {
+            "name": "Dual Exhaust System"
+          },
+          {
+            "name": "Electric Windows - Front and Rear with One-Touch Auto Down - Up and Timer Function"
+          },
+          {
+            "name": "Emergency Tyre Repair Kit"
+          },
+          {
+            "name": "Privacy Glass - Rear"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Front Fog Lights - LED"
+          },
+          {
+            "name": "Headlights - Adaptive Front Lighting System"
+          },
+          {
+            "name": "Headlights - Coming-Leaving Home"
+          },
+          {
+            "name": "Headlights - Dusk-Sensing Lights"
+          },
+          {
+            "name": "Headlights - LED with Auto Headlight Levelling"
+          },
+          {
+            "name": "LED Daytime Running Lights"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "Air Conditioning - Dual Zone Climate Control"
+          },
+          {
+            "name": "Armrest - Front Centre with Slide Function"
+          },
+          {
+            "name": "Auto Dimming Rear View Mirror"
+          },
+          {
+            "name": "Dashboard Panel - Deep Red Vinyl Leather"
+          },
+          {
+            "name": "Dome Interior Courtesy Light with Integrated Spotlight"
+          },
+          {
+            "name": "Engine Start-Stop Button"
+          },
+          {
+            "name": "Front Centre Console with Storage Box"
+          },
+          {
+            "name": "Gear Shift - Leather-Wrapped"
+          },
+          {
+            "name": "Glovebox Illumination"
+          },
+          {
+            "name": "Grab Handles - Front Passenger and Two Rear with Coat Hooks"
+          },
+          {
+            "name": "Head Restraints - Rear"
+          },
+          {
+            "name": "Heated Front Seats with 3-Stage Settings"
+          },
+          {
+            "name": "Heated Steering Wheel"
+          },
+          {
+            "name": "Leather - Stone"
+          },
+          {
+            "name": "Luggage Compartment - Light"
+          },
+          {
+            "name": "Pollen Filter"
+          },
+          {
+            "name": "Rain-Sensing Front Wipers"
+          },
+          {
+            "name": "Rear Air Vents"
+          },
+          {
+            "name": "Rear Seats - 60-40 Fold Down Seats"
+          },
+          {
+            "name": "Rear Seats - Centre Armrest with Two Cupholders"
+          },
+          {
+            "name": "Scuff Plates - Blacks"
+          },
+          {
+            "name": "Seatback Pocket - Driver and Front Passenger"
+          },
+          {
+            "name": "Seats - Drivers Power Lumbar Adjustment"
+          },
+          {
+            "name": "Seats - Drivers Power Slide-Recline and Height Adjustment with Memory Function"
+          },
+          {
+            "name": "Seats - Passengers Power Slide-Recline and Height Adjustment"
+          },
+          {
+            "name": "Steering Wheel - Leather Wrapped"
+          },
+          {
+            "name": "Steering Wheel - Paddle Shift"
+          },
+          {
+            "name": "Steering Wheel - Tilt and Height Adjustment"
+          },
+          {
+            "name": "Storage Spaces - Door Pockets"
+          },
+          {
+            "name": "Storage Spaces - Two Cup Holders in Centre Console"
+          },
+          {
+            "name": "Sunvisors - Drivers and Passengers with Covered Vanity Mirror-Ticket Holder-Illumination"
+          },
+          {
+            "name": "Transient Control"
+          },
+          {
+            "name": "Wipers - Front Adjustable Speed with Intermittent"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Adjustable Speed Limiter"
+          },
+          {
+            "name": "Electronic Power Assisted Steering"
+          },
+          {
+            "name": "i-ELOOP Status and i-Stop Status"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "Anti-lock Braking System with Electronic Brake-force Distribution and Emergency Brake Assist"
+          },
+          {
+            "name": "Dual Front Airbags"
+          },
+          {
+            "name": "Dynamic Stability Control - DSC - with Traction Control System - TCS"
+          },
+          {
+            "name": "Electronic Parking Brake with Auto-Disengage Function"
+          },
+          {
+            "name": "Emergency Stop Signalling System - ESS"
+          },
+          {
+            "name": "Front Passenger Airbag Cut-Off Switch"
+          },
+          {
+            "name": "Front Side Airbags"
+          },
+          {
+            "name": "Front and Rear Curtain Airbags"
+          },
+          {
+            "name": "G-Vectoring"
+          },
+          {
+            "name": "Hill Hold Assist"
+          },
+          {
+            "name": "ISOFIX Child Seat Anchorage for Outer Rear Seats"
+          },
+          {
+            "name": "Immobiliser"
+          },
+          {
+            "name": "SKYACTIV-Body Engineered Triple H Body Structure to Help Protect Occupants from Impact Forces"
+          },
+          {
+            "name": "Seatbelt Reminder Audible Warning"
+          },
+          {
+            "name": "Seatbelts - Front 3-point - ELR - x2 with Pre-tensioners and Load-limiters - Height-adjustment"
+          },
+          {
+            "name": "Seatbelts - Rear 3-point - ELR - x3 with Pre-tensioners"
+          },
+          {
+            "name": "Smart City Brake Support"
+          },
+          {
+            "name": "Smart Keyless Entry"
+          },
+          {
+            "name": "Thatcham Catergory 1 Alarm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202611298328759",
+    "name": "Honda Jazz",
+    "year": 2015,
+    "slug": "2015-honda-jazz",
+    "variant": "1.4 i-VTEC ES Plus CVT Euro 5 5dr",
+    "description": "This 2015 Honda Jazz i-VTEC ES Plus is a practical hatchback that offers a reliable driving experience. Powered by a 1.4 litre petrol engine, this vehicle has covered 29,024 miles, which is a very low mileage for its age. It combines the well-known dependability of the Honda brand with a specification that is designed for everyday convenience.\n\nThe interior of this model is equipped with climate control auto air conditioning, ensuring the cabin remains at a comfortable temperature regardless of the weather outside. Accessing the vehicle is made simple with the inclusion of remote keyless entry, allowing for quick and easy entry. Beyond these features, the Jazz is widely recognised for its clever interior design, which provides a surprisingly large boot space that makes it a highly practical choice for carrying luggage or shopping compared to many other cars in its class.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "29,024 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2015 (64 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Petrol"
+          },
+          {
+            "label": "Body type",
+            "value": "Hatchback"
+          },
+          {
+            "label": "Engine",
+            "value": "1.4L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "5"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 5"
+          },
+          {
+            "label": "Body colour",
+            "value": "Blue"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "12.7 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "109mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "98BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "127NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "51.4mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,655mm"
+          },
+          {
+            "label": "Length",
+            "value": "3,900mm"
+          },
+          {
+            "label": "Width",
+            "value": "2,029mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "130mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,500mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "42L"
+          },
+          {
+            "label": "Boot space (seats down)",
+            "value": "883L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "399L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,140kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "128g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "19E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£170"
+          },
+          {
+            "label": "Urban",
+            "value": "42.8mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "58.9mpg"
+          },
+          {
+            "label": "Average",
+            "value": "51.4mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "Auxillary Socket - MP3 Connection"
+          },
+          {
+            "name": "Front Speakers"
+          },
+          {
+            "name": "Rear Speakers"
+          },
+          {
+            "name": "Roof Mounted Aerial"
+          },
+          {
+            "name": "Speed Adjusting Audio Volume"
+          },
+          {
+            "name": "Stereo CD Tuner with MP3 Compatability"
+          },
+          {
+            "name": "USB Socket"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Cruise Control"
+          },
+          {
+            "name": "External Temperature Gauge"
+          },
+          {
+            "name": "MID - Multi Info Display"
+          },
+          {
+            "name": "Tyre Pressure Monitor"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "16in Alloy Wheels"
+          },
+          {
+            "name": "Blue exterior colour"
+          },
+          {
+            "name": "Bumpers - Body Coloured"
+          },
+          {
+            "name": "Door Handles - Body Coloured"
+          },
+          {
+            "name": "Door Mirrors - Body Coloured"
+          },
+          {
+            "name": "Door Mirrors - Electric - Retractable with Indicator"
+          },
+          {
+            "name": "Electric Windows - Front and Rear"
+          },
+          {
+            "name": "Instant Mobility System - IMS Repair Kit"
+          },
+          {
+            "name": "Locking Wheelnuts"
+          },
+          {
+            "name": "Privacy Glass"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "High Mount Brake Light"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "Adjustable Dashboard Illumination"
+          },
+          {
+            "name": "Armrest - Drivers"
+          },
+          {
+            "name": "Ashtray Front"
+          },
+          {
+            "name": "Boot Light"
+          },
+          {
+            "name": "Cargo Luggage Floor Hook"
+          },
+          {
+            "name": "Cigar lighter"
+          },
+          {
+            "name": "Climate Control Auto Air Conditioning"
+          },
+          {
+            "name": "Driver Seat Manual Height Adjustment"
+          },
+          {
+            "name": "Driver Vanity Mirror"
+          },
+          {
+            "name": "Drivers Seat Back Pocket"
+          },
+          {
+            "name": "Dust and Pollen Filter"
+          },
+          {
+            "name": "Flexible Two Tier Boot"
+          },
+          {
+            "name": "Glove Box Cooled"
+          },
+          {
+            "name": "Head Restraints - Front Active"
+          },
+          {
+            "name": "Head Restraints - Rear Centre"
+          },
+          {
+            "name": "Headlights - Audible Reminder"
+          },
+          {
+            "name": "Headlights - Internally Adjustable Height"
+          },
+          {
+            "name": "Interior Light"
+          },
+          {
+            "name": "Leather Shift Knob"
+          },
+          {
+            "name": "Map Light"
+          },
+          {
+            "name": "Paddle Shift Gear Selector - CVT"
+          },
+          {
+            "name": "Passenger Seat Back Pocket"
+          },
+          {
+            "name": "Passenger Vanity Mirror"
+          },
+          {
+            "name": "Rear Parcel Shelf"
+          },
+          {
+            "name": "Reclining Rear Seat"
+          },
+          {
+            "name": "Seats - Magic Flexibility System"
+          },
+          {
+            "name": "Steering Wheel - Leather"
+          },
+          {
+            "name": "Steering Wheel - Remote Audio Controls"
+          },
+          {
+            "name": "Steering Wheel - Tilt and Telescopic Adjustment"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Power Assisted Steering"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "ABS - Anti Lock Braking System"
+          },
+          {
+            "name": "Airbag - Dual Front Supplemental Restraint System - SRS - Driver"
+          },
+          {
+            "name": "Airbag - Dual Front Supplemental Restraint System - SRS - Passenger"
+          },
+          {
+            "name": "Airbag - Dual Side Supplement Restraint System - SRS"
+          },
+          {
+            "name": "Airbag - Passenger Cut Off Switch"
+          },
+          {
+            "name": "Alarm - Perimeter"
+          },
+          {
+            "name": "EBD - Electronic Brakeforce Distribution"
+          },
+          {
+            "name": "Emergency Brake Assist - EBA"
+          },
+          {
+            "name": "ISOFIX Points"
+          },
+          {
+            "name": "Remote Keyless Entry"
+          },
+          {
+            "name": "Rolling Code ECU Engine Immobiliser"
+          },
+          {
+            "name": "Side Curtain Airbags"
+          },
+          {
+            "name": "Super Locking"
+          },
+          {
+            "name": "VSA - Vehicle Stability Assist"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202609306527885",
+    "name": "Audi A4",
+    "year": 2019,
+    "slug": "2019-audi-a4",
+    "variant": "2.0 TDI 35 SE S Tronic Euro 6 (s/s) 4dr",
+    "description": "2019 Audi A4 35 TDI SE S Tronic Saloon\n\nA superb example of the Audi A4, combining premium comfort, excellent economy and a great specification. This 2019 35 TDI SE S Tronic has covered 103,952 miles and benefits from Full Service History, 2 previous owners, 2 keys and an MOT valid until 24/02/2027.\n\nWell equipped with Apple CarPlay, heated seats, parking sensors, satellite navigation, Bluetooth, climate control, cruise control and multifunction steering wheel.\n\nA refined and comfortable automatic saloon that drives very well and presents nicely for its age and mileage.\n\nNationwide delivery available. Viewings and test drives by appointment.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "103,952 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2019 (19 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Diesel"
+          },
+          {
+            "label": "Body type",
+            "value": "Saloon"
+          },
+          {
+            "label": "Engine",
+            "value": "2.0L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "4"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 6"
+          },
+          {
+            "label": "Body colour",
+            "value": "Black"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "8.9 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "136mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "16"
+          },
+          {
+            "label": "Engine power",
+            "value": "148BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "320NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "51.4mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,428mm"
+          },
+          {
+            "label": "Length",
+            "value": "4,738mm"
+          },
+          {
+            "label": "Width",
+            "value": "2,022mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,820mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "40L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,465kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "114g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "22E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£200"
+          },
+          {
+            "label": "Average",
+            "value": "51.4mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "2"
+          },
+          {
+            "label": "Service history",
+            "value": "Full"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "2 x USB Charging Ports and 1 x AUX-IN"
+          },
+          {
+            "name": "8 Passive Loudspeakers"
+          },
+          {
+            "name": "Audi Connect Safety and Service - e-call"
+          },
+          {
+            "name": "Audi Entertainment Mobile"
+          },
+          {
+            "name": "Bluetooth Interface"
+          },
+          {
+            "name": "DAB Digital Radio"
+          },
+          {
+            "name": "Driver Information System - 7in Colour Display"
+          },
+          {
+            "name": "MMI Navigation - SD Card Based"
+          },
+          {
+            "name": "MMI Radio Plus with Smartphone Interface"
+          },
+          {
+            "name": "Technology Pack"
+          },
+          {
+            "name": "Towbar Preparation"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Audi Drive Select"
+          },
+          {
+            "name": "Cruise Control System with Freewheeling Capability and Speed Limiter"
+          },
+          {
+            "name": "Rear View Camera"
+          },
+          {
+            "name": "Tyre Pressure Warning Light"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "17in Alloy Wheels - 5-Parallel Spoke Design"
+          },
+          {
+            "name": "Air Inlets in Titan Black"
+          },
+          {
+            "name": "Anti Theft Locking Wheel Bolts"
+          },
+          {
+            "name": "Black exterior colour"
+          },
+          {
+            "name": "Body Coloured Door Mirrors"
+          },
+          {
+            "name": "Chrome-Plated Trims for Exhaust System"
+          },
+          {
+            "name": "Door Handles with Chrome Inlay"
+          },
+          {
+            "name": "Door Mirrors - Electrically Adjustable and Heated with Built-in LED Indicators"
+          },
+          {
+            "name": "Door Mirrors - Electrically Folding"
+          },
+          {
+            "name": "Electric Windows - Front and Rear"
+          },
+          {
+            "name": "High Gloss Package"
+          },
+          {
+            "name": "Radiator Grille - Titan Black with Inlays in Chrome"
+          },
+          {
+            "name": "Rear Diffuser with Trapazoidal Tailpipe Design"
+          },
+          {
+            "name": "Tyre Repair Kit"
+          },
+          {
+            "name": "Windscreen with Acoustic Glazing"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "High-Beam Assist"
+          },
+          {
+            "name": "LED Headlights with LED Rear Lights and Dynamic Rear Indicators"
+          },
+          {
+            "name": "Light and Rain Sensors"
+          },
+          {
+            "name": "Xenon Headlights with LED Daytime Running Lights"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "3-Spoke Leather Trimmed Multi-Function Steering Wheel with Chrome Clip"
+          },
+          {
+            "name": "Auto-Dimming Rear-View Mirror"
+          },
+          {
+            "name": "Concept Cloth - Black"
+          },
+          {
+            "name": "Deluxe 3-Zone Electronic Climate Control"
+          },
+          {
+            "name": "Door Sill Trims with Aluminium Inlay"
+          },
+          {
+            "name": "Electric Boot Lid Release"
+          },
+          {
+            "name": "Front Centre Armrest"
+          },
+          {
+            "name": "Front and Rear Floor Mats"
+          },
+          {
+            "name": "Heated Front Seats"
+          },
+          {
+            "name": "Inlays - Aluminium Ellipse - Silver"
+          },
+          {
+            "name": "Interior Lighting"
+          },
+          {
+            "name": "Keyless Go"
+          },
+          {
+            "name": "Luggage Compartment Mat"
+          },
+          {
+            "name": "Manual Height Adjustment for Front Seats"
+          },
+          {
+            "name": "Non-Smoking Package"
+          },
+          {
+            "name": "Split-Folding Rear Seat Bench in 3 Parts - 40-20-40 with Rear Centre Armrest"
+          },
+          {
+            "name": "Sun Visors - with Vanity Mirror"
+          },
+          {
+            "name": "Tool Kit and Jack"
+          }
+        ]
+      },
+      {
+        "category": "Other",
+        "items": [
+          {
+            "name": "Carplay"
+          }
+        ]
+      },
+      {
+        "category": "Paint",
+        "items": [
+          {
+            "name": "Floret Silver"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Comfort Dynamic Suspension"
+          },
+          {
+            "name": "Electromechanical Power Steering"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "6-Airbag System"
+          },
+          {
+            "name": "ABS - Anti-Lock Braking System"
+          },
+          {
+            "name": "Anti-Theft Alarm"
+          },
+          {
+            "name": "ESC - Electronic Stabilisation Control inc ABS - ASR and EDL"
+          },
+          {
+            "name": "Electromechanical Parking Brake"
+          },
+          {
+            "name": "First Aid Kit and Warning Triangle"
+          },
+          {
+            "name": "ISOFIX Child Seat Mounting and Top Tether"
+          },
+          {
+            "name": "Multi Collision Brake Assist"
+          },
+          {
+            "name": "Parking System Plus"
+          },
+          {
+            "name": "Pop-Up Bonnet for Pedestrian Protection"
+          },
+          {
+            "name": "Pre-Sense City"
+          },
+          {
+            "name": "Rear Side Airbags"
+          },
+          {
+            "name": "Seat Belt Monitoring"
+          },
+          {
+            "name": "Variable Restraint System"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "advertId": "202611238153707",
+    "name": "Volkswagen Polo",
+    "year": 2015,
+    "slug": "2015-volkswagen-polo",
+    "variant": "1.2 TSI BlueMotion Tech SE DSG Euro 6 (s/s) 5dr",
+    "description": "This 2015 Volkswagen Polo TSI SE is a well-maintained hatchback that has been cared for by only two owners from new. With a very low mileage of 20,453 miles, this vehicle offers a reliable option for those seeking a compact car with a proven history. It is powered by a 1.2-litre petrol engine, which meets Euro 6 emission standards, ensuring it remains compliant with modern environmental regulations.\n\nThe vehicle is designed with practicality and efficiency in mind, making it an economical choice for daily driving. It achieves an impressive fuel economy of 60 mpg, helping to keep running costs manageable alongside its low insurance group rating and low CO2 emissions. Inside, the cabin is equipped with manual air conditioning for comfort, while the integrated Bluetooth system provides both phone connectivity and audio streaming, allowing for seamless integration with your devices while on the move.",
+    "specs": [
+      {
+        "category": "Overview",
+        "items": [
+          {
+            "label": "Mileage",
+            "value": "20,453 miles"
+          },
+          {
+            "label": "Registration",
+            "value": "2015 (65 reg)"
+          },
+          {
+            "label": "Fuel type",
+            "value": "Petrol"
+          },
+          {
+            "label": "Body type",
+            "value": "Hatchback"
+          },
+          {
+            "label": "Engine",
+            "value": "1.2L"
+          },
+          {
+            "label": "Gearbox",
+            "value": "Automatic"
+          },
+          {
+            "label": "Doors",
+            "value": "5"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Emission class",
+            "value": "Euro 6"
+          },
+          {
+            "label": "Body colour",
+            "value": "Black"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "label": "0-62mph",
+            "value": "10.8 seconds"
+          },
+          {
+            "label": "Top speed",
+            "value": "114mph"
+          },
+          {
+            "label": "Cylinders",
+            "value": "4"
+          },
+          {
+            "label": "Valves",
+            "value": "8"
+          },
+          {
+            "label": "Engine power",
+            "value": "89BHP"
+          },
+          {
+            "label": "Engine torque",
+            "value": "160NM"
+          },
+          {
+            "label": "Miles per gallon",
+            "value": "60.1mpg"
+          }
+        ]
+      },
+      {
+        "category": "Size and dimensions",
+        "items": [
+          {
+            "label": "Height",
+            "value": "1,462mm"
+          },
+          {
+            "label": "Length",
+            "value": "3,972mm"
+          },
+          {
+            "label": "Width",
+            "value": "1,901mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "143mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "2,470mm"
+          },
+          {
+            "label": "Seats",
+            "value": "5"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "45L"
+          },
+          {
+            "label": "Boot space (seats down)",
+            "value": "952L"
+          },
+          {
+            "label": "Boot space (seats up)",
+            "value": "280L"
+          },
+          {
+            "label": "Minimum kerb weight",
+            "value": "1,139kg"
+          }
+        ]
+      },
+      {
+        "category": "Running costs",
+        "items": [
+          {
+            "label": "CO₂ emissions",
+            "value": "109g/km"
+          },
+          {
+            "label": "Insurance group",
+            "value": "15E"
+          },
+          {
+            "label": "Tax per year",
+            "value": "£20"
+          },
+          {
+            "label": "Urban",
+            "value": "48.7mpg"
+          },
+          {
+            "label": "Extra Urban",
+            "value": "68.9mpg"
+          },
+          {
+            "label": "Average",
+            "value": "60.1mpg"
+          }
+        ]
+      },
+      {
+        "category": "History",
+        "items": [
+          {
+            "label": "Owners",
+            "value": "2"
+          }
+        ]
+      }
+    ],
+    "features": [
+      {
+        "category": "Audio and Communications",
+        "items": [
+          {
+            "name": "12V Socket - Centre Console"
+          },
+          {
+            "name": "Aux-In Socket"
+          },
+          {
+            "name": "Bluetooth Audio Connection"
+          },
+          {
+            "name": "Bluetooth Phone Connectivity"
+          },
+          {
+            "name": "Colour Touch Screen - 6.5in"
+          },
+          {
+            "name": "Composition Media System"
+          },
+          {
+            "name": "DAB+ - Digital Radio Reception"
+          },
+          {
+            "name": "MDI - Multi Device Interface"
+          },
+          {
+            "name": "MP3 Compatible CD Player"
+          },
+          {
+            "name": "SD Card Reader"
+          },
+          {
+            "name": "Sound Output - 4x20 Watt"
+          },
+          {
+            "name": "Speakers x8"
+          },
+          {
+            "name": "Title and Cover Art Display"
+          },
+          {
+            "name": "USB Socket"
+          }
+        ]
+      },
+      {
+        "category": "Drivers Assistance",
+        "items": [
+          {
+            "name": "Car Information Display"
+          },
+          {
+            "name": "Driver Alert System"
+          },
+          {
+            "name": "Multi-function Display"
+          },
+          {
+            "name": "Multifunction Computer"
+          },
+          {
+            "name": "Think Blue - Trainer - Driver Tips - Journey Analysis"
+          },
+          {
+            "name": "Tyre Pressure Loss Indicator"
+          }
+        ]
+      },
+      {
+        "category": "Exterior",
+        "items": [
+          {
+            "name": "15in Alloy Wheels - Lyon"
+          },
+          {
+            "name": "Anti-Theft Wheel Bolts"
+          },
+          {
+            "name": "Black exterior colour"
+          },
+          {
+            "name": "Body Coloured Bumpers"
+          },
+          {
+            "name": "Body Coloured Door Handles"
+          },
+          {
+            "name": "Body Coloured Side Sills"
+          },
+          {
+            "name": "Body-Coloured Door Mirrors with Integrated Indicators"
+          },
+          {
+            "name": "Chrome Trimmed Front Air Intake Grille Surround"
+          },
+          {
+            "name": "Door Mirrors - Electrically Adjustable and Heated"
+          },
+          {
+            "name": "Electric Windows - Front and Rear"
+          },
+          {
+            "name": "Heated Rear Windscreen"
+          },
+          {
+            "name": "Radiator Grille - Black with Chrome Louvres"
+          },
+          {
+            "name": "Spare Wheel - 15in Steel"
+          },
+          {
+            "name": "Tinted Glass - Heat Insulating Green"
+          }
+        ]
+      },
+      {
+        "category": "Illumination",
+        "items": [
+          {
+            "name": "Daytime Running Lights"
+          },
+          {
+            "name": "Headlights - Halogen Clear - Range Adjustable"
+          },
+          {
+            "name": "High Level 3rd Brake Light"
+          },
+          {
+            "name": "Lights on Warning Buzzer"
+          }
+        ]
+      },
+      {
+        "category": "Interior",
+        "items": [
+          {
+            "name": "Air Conditioning - Manual"
+          },
+          {
+            "name": "Air Vent Surrounds - Matt Chrome"
+          },
+          {
+            "name": "Carpet - Black"
+          },
+          {
+            "name": "Cup Holders - Front x2"
+          },
+          {
+            "name": "Dashboard - Titan Black"
+          },
+          {
+            "name": "Dust and Pollen Filter"
+          },
+          {
+            "name": "Front Seat Back Storage Pockets"
+          },
+          {
+            "name": "Front Windscreen Washers and Wipers with 4 Speeds including Interval Delay"
+          },
+          {
+            "name": "Galvanised Body"
+          },
+          {
+            "name": "Gear Knob - Leather"
+          },
+          {
+            "name": "Gear Lever Gaiter Surround - Matt Chrome"
+          },
+          {
+            "name": "Glovebox"
+          },
+          {
+            "name": "Grab Handles - Front x2 Rear x2 with Coat Hooks"
+          },
+          {
+            "name": "Handbrake Grip Button - Matt Chrome"
+          },
+          {
+            "name": "Head Restraints - Front Whiplash Optimised"
+          },
+          {
+            "name": "Height and Reach Adjustable Steering Wheel"
+          },
+          {
+            "name": "High Gloss Black Decorative Inserts"
+          },
+          {
+            "name": "Instrument Lighting - White Adjustable Panel Illumination"
+          },
+          {
+            "name": "Interior Lighting Delay"
+          },
+          {
+            "name": "Leather Trimmed Handbrake Grip"
+          },
+          {
+            "name": "Load Sill Protector"
+          },
+          {
+            "name": "Luggage Compartment - Hooks x2"
+          },
+          {
+            "name": "Luggage Compartment - Variable Load Floor"
+          },
+          {
+            "name": "Luggage Compartment Cover - Removable"
+          },
+          {
+            "name": "Luggage Compartment Light"
+          },
+          {
+            "name": "Matt Chrome - Internal Door Handles"
+          },
+          {
+            "name": "Reading Lights - Front x2"
+          },
+          {
+            "name": "Reading Lights - Rear"
+          },
+          {
+            "name": "SMS Functionality - Read - Compose and Send SMS Messages Using Touch Screen Display - Android Compatible Smartphones Only"
+          },
+          {
+            "name": "Seats - Front Comfort"
+          },
+          {
+            "name": "Seats - Height Adjustment - Front"
+          },
+          {
+            "name": "Simultaneous Pairing of 2 Compatible Mobile Devices"
+          },
+          {
+            "name": "Split Folding Rear Backrests 60-40"
+          },
+          {
+            "name": "Steering Wheel - 3-Spoke - Leather Trimmed"
+          },
+          {
+            "name": "Steering Wheel - Multifunction"
+          },
+          {
+            "name": "Storage Compartment in Centre Console"
+          },
+          {
+            "name": "Storage Compartment in Front Doors"
+          },
+          {
+            "name": "Storage Compartment in Rear Doors"
+          },
+          {
+            "name": "Sun Visors - Vanity Mirrors and Illuminated x2"
+          },
+          {
+            "name": "Sunglasses Holder"
+          },
+          {
+            "name": "Three Rear Head Restraints"
+          }
+        ]
+      },
+      {
+        "category": "Performance",
+        "items": [
+          {
+            "name": "Power Assisted Steering - Speed Sensitive"
+          }
+        ]
+      },
+      {
+        "category": "Safety and Security",
+        "items": [
+          {
+            "name": "ABS - Anti-Lock Braking System"
+          },
+          {
+            "name": "ASR - Anti Slip Regulation"
+          },
+          {
+            "name": "Airbags - Driver"
+          },
+          {
+            "name": "Airbags - Front Passenger"
+          },
+          {
+            "name": "Airbags - Front Side Head"
+          },
+          {
+            "name": "Airbags - Front Thorax"
+          },
+          {
+            "name": "Alarm with Interior Protection"
+          },
+          {
+            "name": "Automatic Post-Collision Braking System"
+          },
+          {
+            "name": "Central Locking - Remote with 2 Remote Keys"
+          },
+          {
+            "name": "Differential Lock - Electronic"
+          },
+          {
+            "name": "ESC - Electronic Stability Control"
+          },
+          {
+            "name": "Electronic Engine Immobiliser"
+          },
+          {
+            "name": "HBA - Hydraulic Brake Assist"
+          },
+          {
+            "name": "Hill Hold Assist"
+          },
+          {
+            "name": "ISOFIX Child Seat Preparation for 2 Rear Seats"
+          },
+          {
+            "name": "Keys - Two Remote Control Folding Keys"
+          },
+          {
+            "name": "Warning Buzzer and Light for Front Seat Belts if Unfastened"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -14,8 +14,25 @@ const arrow =
 
 export function CarCard({ car, priority }: { car: Car; priority?: boolean }) {
   const track = useRef<HTMLDivElement>(null);
+  const press = useRef<{ x: number; y: number } | null>(null);
   const [idx, setIdx] = useState(0);
   const n = car.images.length;
+  const href = `/cars/${car.slug}`;
+
+  const onPointerDown = (event: React.PointerEvent) => {
+    if ((event.target as HTMLElement).closest("button, a")) {
+      press.current = null;
+      return;
+    }
+    press.current = { x: event.clientX, y: event.clientY };
+  };
+  const onPointerUp = (event: React.PointerEvent) => {
+    const start = press.current;
+    press.current = null;
+    if (!start || (event.target as HTMLElement).closest("button, a")) return;
+    if (Math.hypot(event.clientX - start.x, event.clientY - start.y) > 10) return;
+    window.location.assign(href);
+  };
 
   const go = (d: number) => {
     const el = track.current;
@@ -32,7 +49,11 @@ export function CarCard({ car, priority }: { car: Car; priority?: boolean }) {
 
   return (
     <Blueprint as="article" className="flex flex-col">
-      <div className="relative aspect-[4/3] overflow-hidden border-b border-line">
+      <div
+        className="relative aspect-[4/3] cursor-pointer overflow-hidden border-b border-line"
+        onPointerDown={onPointerDown}
+        onPointerUp={onPointerUp}
+      >
         <div
           ref={track}
           onScroll={onScroll}
@@ -78,11 +99,18 @@ export function CarCard({ car, priority }: { car: Car; priority?: boolean }) {
       <div className="flex flex-1 flex-col gap-1.5 px-[18px] pb-5 pt-[18px]">
         <span className="text-[13px] font-semibold uppercase tracking-[0.08em] text-steel-700">{carMeta(car)}</span>
         <div className="flex items-baseline justify-between gap-3">
-          <h3 className="text-[26px] uppercase leading-[1.05]">{car.name}</h3>
+          <h3 className="text-[26px] uppercase leading-[1.05]">
+            <a href={href} className="hover:text-steel-700">
+              {car.name}
+            </a>
+          </h3>
           <span className="whitespace-nowrap font-heading text-[26px] font-semibold leading-none tabular-nums">{car.price}</span>
         </div>
         <span className="text-sm text-ink/70">{car.detail}</span>
         <div className="mt-auto flex flex-col gap-1.5 pt-3.5">
+          <a href={href} className={cx(btn.base, btn.ghost, btn.md, "w-full")}>
+            View spec and features
+          </a>
           <a
             href={site.phoneHref}
             aria-label={`Send an enquiry about the ${car.year} ${car.name} — call ${site.phone}`}

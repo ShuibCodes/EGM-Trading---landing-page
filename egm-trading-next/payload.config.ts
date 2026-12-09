@@ -11,6 +11,8 @@ import sharp from "sharp";
 import { Cars } from "./collections/Cars";
 import { Media } from "./collections/Media";
 import { Users } from "./collections/Users";
+import { fillCarSpecs } from "./lib/fill-car-specs";
+import { migrations } from "./migrations";
 import { seedCars } from "./lib/seed-cars";
 
 const filename = fileURLToPath(import.meta.url);
@@ -27,7 +29,10 @@ export default buildConfig({
     },
   },
   collections: [Users, Media, Cars],
-  onInit: seedCars,
+  onInit: async (payload) => {
+    await seedCars(payload);
+    await fillCarSpecs(payload);
+  },
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || "",
   typescript: {
@@ -36,6 +41,7 @@ export default buildConfig({
   db: usePostgres
     ? postgresAdapter({
         pool: { connectionString: databaseUrl },
+        prodMigrations: migrations,
         push: process.env.PAYLOAD_DB_PUSH === "true",
       })
     : sqliteAdapter({
@@ -53,7 +59,7 @@ export default buildConfig({
       collections: {
         cars: {
           enabled: true,
-          description: "Cars shown on the EGM Trading website. Edit price, description, photos, and whether a car is visible.",
+          description: "Cars shown on the EGM Trading website. Edit price, description, specifications, features, photos, and whether a car is visible.",
         },
         media: {
           enabled: true,

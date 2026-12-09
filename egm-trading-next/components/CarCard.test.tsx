@@ -24,6 +24,11 @@ describe("CarCard callback entry point", () => {
     expect(html).toContain(">Request a callback</button>");
   });
 
+  it("links to the car page", () => {
+    expect(html).toContain('href="/cars/audi-a4"');
+    expect(html).toContain("View spec and features");
+  });
+
   it("keeps both phone links", () => {
     expect(html.split(`href="${site.phoneHref}"`)).toHaveLength(3);
   });

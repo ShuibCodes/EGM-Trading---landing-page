@@ -157,9 +157,37 @@ export interface Car {
   body: string;
   price: string;
   detail: string;
+  variant?: string | null;
+  description?: string | null;
+  specs?:
+    | {
+        category: string;
+        items?:
+          | {
+              label: string;
+              value: string;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  features?:
+    | {
+        category: string;
+        items?:
+          | {
+              name: string;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
   photos: (string | Media)[];
   sortOrder?: number | null;
   showOnSite?: boolean | null;
+  slug?: string | null;
   updatedAt: string;
   createdAt: string;
 }
@@ -290,9 +318,35 @@ export interface CarsSelect<T extends boolean = true> {
   body?: T;
   price?: T;
   detail?: T;
+  variant?: T;
+  description?: T;
+  specs?:
+    | T
+    | {
+        category?: T;
+        items?:
+          | T
+          | {
+              label?: T;
+              value?: T;
+              id?: T;
+            };
+      };
+  features?:
+    | T
+    | {
+        category?: T;
+        items?:
+          | T
+          | {
+              name?: T;
+              id?: T;
+            };
+      };
   photos?: T;
   sortOrder?: T;
   showOnSite?: T;
+  slug?: T;
   updatedAt?: T;
   createdAt?: T;
 }
