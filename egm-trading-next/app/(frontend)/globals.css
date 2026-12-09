@@ -40,3 +40,8 @@
   :focus-visible { outline: 2px solid var(--color-steel); outline-offset: 2px; }
   ::selection { background: var(--color-steel-200); }
 }
+
+/* Callback stays in the page. Hide the request buttons until it should be offered again. */
+button[aria-label^="Request a callback"] {
+  display: none !important;
+}
