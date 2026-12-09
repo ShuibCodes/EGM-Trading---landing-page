@@ -21,4 +21,7 @@ export const fallbackCars: Car[] = [
   { id: "honda-civic", name: "Honda Civic", year: 2012, colour: "Silver", body: "Hatchback", price: "£6,223", detail: "Manual", images: photos("honda-civic", 1) },
 ];
 
+/** Same list under the name the callback form and its tests already import. */
+export const cars = fallbackCars;
+
 export const carMeta = (c: Car) => `${c.year} · ${c.colour} · ${c.body}`;
