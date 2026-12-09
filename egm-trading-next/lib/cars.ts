@@ -11,8 +11,8 @@ export type Car = {
 
 const photos = (id: string, n: number) => Array.from({ length: n }, (_, i) => `/cars/${id}-${i + 1}.jpg`);
 
-// TODO: prices and details are placeholders — swap for real stock data (or fetch from a CMS / DMS feed).
-export const cars: Car[] = [
+/** Bundled stock used to seed Payload, and as a fallback if the CMS cannot be reached. */
+export const fallbackCars: Car[] = [
   { id: "audi-a4", name: "Audi A4", year: 2019, colour: "Black", body: "Saloon", price: "£15,995", detail: "Manual · Cloth interior · Tri-zone climate", images: photos("audi-a4", 7) },
   { id: "merc-cla", name: "Mercedes CLA", year: 2017, colour: "White", body: "Coupé", price: "£13,495", detail: "AMG Line · Automatic · Sport seats", images: photos("merc-cla", 7) },
   { id: "jeep-compass", name: "Jeep Compass", year: 2022, colour: "Slate blue", body: "SUV", price: "£9,500", detail: "Black alloys · Roof rails", images: photos("jeep-compass", 3) },

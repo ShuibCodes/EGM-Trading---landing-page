@@ -1,8 +1,9 @@
-import { cars } from "@/lib/cars";
+import { getCars } from "@/lib/get-cars";
 import { container, kicker } from "@/lib/ui";
 import { CarCard } from "./CarCard";
 
-export function Stock() {
+export async function Stock() {
+  const cars = await getCars();
   return (
     <section id="stock" className={`${container} scroll-mt-16 pb-14 pt-12 md:pt-20`}>
       <span className={kicker}>01 · In stock now</span>

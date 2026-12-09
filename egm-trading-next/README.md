@@ -4,9 +4,15 @@ Next.js (App Router) + Tailwind CSS v4. Mobile-first, built to turn visits into 
 
 ```bash
 npm install
-cp .env.example .env.local   # add ANTHROPIC_API_KEY for AI chat answers (optional)
+cp .env.example .env   # PAYLOAD_SECRET is created for you if you already ran the installer
 npm run dev
 ```
+
+Payload expects Node.js `22.23.5`, `24.22.3`, or `26.13.1` or newer. This machine is on 22.22.3, which is enough to run the site. Upgrade Node before using the `payload` CLI (`generate:types` fails on 22.22.3).
+
+Stock is edited in Payload, not in code. With the dev server running, open [http://localhost:3000/admin](http://localhost:3000/admin), create the first login, then use **Website → Cars**. Changes show on the homepage as soon as you save. Untick “Show on the website” to hide a car.
+
+The MCP server is at `http://localhost:3000/api/mcp`. In the admin, open **MCP → API Keys**, create a key, allow Cars, and replace `MCP-USER-API-KEY` in `.cursor/mcp.json`.
 
 ## Design reference
 
@@ -19,10 +25,11 @@ npm run dev
 
 ```
 app/
-  page.tsx               Nav → Hero → Stock → Sell → Footer, wrapped in ChatProvider
-  globals.css            Design tokens (@theme) + base styles
-  api/chat/route.ts      AI answers to free-text questions (Anthropic Messages API)
-  api/callback/route.ts  Receives callback leads — TODO: wire to email/CRM
+  (frontend)/page.tsx    Nav → Hero → Stock → Sell → Footer, wrapped in ChatProvider
+  (frontend)/globals.css Design tokens (@theme) + base styles
+  (payload)/             Payload admin (`/admin`) and API (`/api`)
+  (frontend)/api/chat/route.ts      AI answers to free-text questions
+  (frontend)/api/callback/route.ts  Receives callback leads — TODO: wire to email/CRM
 components/
   Chat.tsx               ChatProvider, useChat(), <ChatButton>, floating button + panel
   CarCard.tsx            Swipe carousel (scroll-snap) + callback CTA
@@ -30,7 +37,8 @@ components/
   ui/Blueprint.tsx       Hairline frame with "+" corner marks
   ui/icons.tsx           Lucide icons @ 1.5 stroke
 lib/
-  cars.ts                Stock data (placeholder prices)
+  cars.ts                Car type, plus the stock used to seed Payload
+  get-cars.ts            Loads visible cars from Payload for the page and chat
   site.ts                Business name + phone (placeholder)
   ui.ts                  Class recipes: btn, kicker, container, duotone
 public/cars/             Car photos, named {car-id}-{n}.jpg
@@ -48,7 +56,7 @@ Car card → "Request a callback" → first name → UK phone (validated) → pr
 
 - [ ] Real phone number in `lib/site.ts`
 - [ ] `NEXT_PUBLIC_SITE_URL` set to the live domain (social share previews need absolute URLs)
-- [ ] Real prices, mileage and specs in `lib/cars.ts` (or load them from a feed)
+- [ ] Real prices, mileage and specs in the Payload admin (Website → Cars)
 - [ ] Deliver leads from `app/api/callback/route.ts` (DB, email, SMS or CRM)
 - [ ] Rate-limit both API routes
 - [ ] Analytics events on `open` (Chat.tsx) and successful callback bookings

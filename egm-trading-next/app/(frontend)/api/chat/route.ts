@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { cars, carMeta } from "@/lib/cars";
+import { carMeta, getCars } from "@/lib/get-cars";
 
 export async function POST(req: Request) {
   const { question, carId, booked } = await req.json().catch(() => ({}));
@@ -10,6 +10,7 @@ export async function POST(req: Request) {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || typeof question !== "string" || !question.trim()) return NextResponse.json({ reply: fallback });
 
+  const cars = await getCars();
   const car = cars.find((c) => c.id === carId);
   const stock = cars.map((c) => `${c.name} (${carMeta(c)}, ${c.price}; ${c.detail})`).join("; ");
   const system = [
