@@ -1,6 +1,9 @@
 import { sql, type MigrateDownArgs, type MigrateUpArgs } from "@payloadcms/db-postgres";
 
-async function up({ db }: MigrateUpArgs): Promise<void> {
+type SqlExecutor = Pick<MigrateUpArgs["db"], "execute">;
+
+/** Adds the spec columns without Payload's interactive migration prompt. */
+export async function ensureCarSpecColumns(db: SqlExecutor): Promise<void> {
   await db.execute(sql`ALTER TABLE "cars" ADD COLUMN IF NOT EXISTS "variant" varchar`);
   await db.execute(sql`ALTER TABLE "cars" ADD COLUMN IF NOT EXISTS "description" varchar`);
   await db.execute(sql`ALTER TABLE "cars" ADD COLUMN IF NOT EXISTS "slug" varchar`);
@@ -54,6 +57,10 @@ async function up({ db }: MigrateUpArgs): Promise<void> {
   `);
   await db.execute(sql`CREATE INDEX IF NOT EXISTS "cars_features_items_order_idx" ON "cars_features_items" ("_order")`);
   await db.execute(sql`CREATE INDEX IF NOT EXISTS "cars_features_items_parent_id_idx" ON "cars_features_items" ("_parent_id")`);
+}
+
+async function up({ db }: MigrateUpArgs): Promise<void> {
+  await ensureCarSpecColumns(db);
 }
 
 async function down({ db }: MigrateDownArgs): Promise<void> {

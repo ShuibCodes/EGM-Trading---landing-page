@@ -12,7 +12,7 @@ import { Cars } from "./collections/Cars";
 import { Media } from "./collections/Media";
 import { Users } from "./collections/Users";
 import { fillCarSpecs } from "./lib/fill-car-specs";
-import { migrations } from "./migrations";
+import { ensureCarSpecColumns } from "./migrations";
 import { seedCars } from "./lib/seed-cars";
 
 const filename = fileURLToPath(import.meta.url);
@@ -30,8 +30,19 @@ export default buildConfig({
   },
   collections: [Users, Media, Cars],
   onInit: async (payload) => {
+    if (usePostgres) {
+      try {
+        await ensureCarSpecColumns(payload.db.drizzle);
+      } catch (error) {
+        payload.logger.error({ err: error, msg: "Could not add car spec columns" });
+      }
+    }
     await seedCars(payload);
-    await fillCarSpecs(payload);
+    try {
+      await fillCarSpecs(payload);
+    } catch (error) {
+      payload.logger.error({ err: error, msg: "Could not fill car specs" });
+    }
   },
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || "",
@@ -41,7 +52,6 @@ export default buildConfig({
   db: usePostgres
     ? postgresAdapter({
         pool: { connectionString: databaseUrl },
-        prodMigrations: migrations,
         push: process.env.PAYLOAD_DB_PUSH === "true",
       })
     : sqliteAdapter({
